@@ -33,7 +33,7 @@ author_profile: true
  
   <!-- Publications Section -->
   <section id="publications" class="content-section">
-    <h2 class="section-header">Accepted and Published Articles</h2>
+    <h2 class="section-header">Accepted and Published Papers</h2>
 
                    <div class="paper">
       <h3>How Does Wage Inequality Affect the Labor Movement?</h3>
