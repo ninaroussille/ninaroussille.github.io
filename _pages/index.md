@@ -146,7 +146,7 @@ author_profile: true
         <div class="paper">
       <h3>The Effects of a Shorter Workweek on Employment, Output, and Productivity</h3>
       <p class="paper-meta">(with Pauline Carry, Claire Montialoux, Elio Nimier-David and Alexandra Roulet)</p>
-       <p class="paper-meta">[October 2026] Revise and Resubmit, <strong> Quarterly Journal of Economics </p>
+       <p class="paper-meta">[October 2026] Revise and Resubmit, <strong> Quarterly Journal of Economics</strong></p>
          <div class="paper-links">
         <a href="/files/CMNRR_2026.pdf" target="_blank">PDF</a>
       </div>
