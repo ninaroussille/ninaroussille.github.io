@@ -33,7 +33,7 @@ author_profile: true
  
   <!-- Publications Section -->
   <section id="publications" class="content-section">
-    <h2 class="section-header">Publications</h2>
+    <h2 class="section-header">Accepted and Published Articles</h2>
 
                    <div class="paper">
       <h3>How Does Wage Inequality Affect the Labor Movement?</h3>
@@ -45,6 +45,19 @@ author_profile: true
       <details class="paper-abstract">
         <summary>Click to view abstract</summary>
         <p>  This paper provides evidence on how wage inequality among workers affects the labor movement using three complementary research designs: a vignette experiment with union organizers, a natural policy experiment that increased wage inequality among Wisconsin school teachers, and an information intervention during the 2023 Writers Guild of America strike. Across all studies, we find that inequality undermines union strength through multiple channels. First, workers with high individual bargaining power are more likely to withdraw support in unequal environments, preferring individual over collective bargaining. Second, union organizers facing hypothetical choices strategically respond to inequality in ways that may preserve membership but limit redistribution, such as shifting their campaign away from wages and choosing smaller, more homogeneous bargaining units.</p>
+      </details>
+    </div>
+
+        <div class="paper">
+      <h3>Bidding for Talent: A Test of Conduct in a High-Wage Labor Market</h3>
+      <p class="paper-meta">(with Benjamin Scuderi)</p>
+      <p class="paper-meta">[Updated, January 2026] Conditionally Accepted, <strong>American Economic Review</strong></p>
+      <div class="paper-links">
+        <a href="/files/Roussille_Scuderi_Jan2026.pdf" target="_blank">PDF</a>
+      </div>
+      <details class="paper-abstract">
+        <summary>Click to view abstract</summary>
+        <p>We develop a procedure for adjudicating between models of firm wage-setting conduct. Using data from a U.S. job search platform, we propose a methodology to aggregate workers' choices over menus of jobs into rankings of firms' non-wage amenities. We use these estimates to formulate a test of conduct based on exclusion restrictions. Oligopsonistic models incorporating strategic interactions between firms and tailoring of wage offers to workers' outside options are rejected in favor of monopsonistic models featuring near-uniform markdowns. Misspecification has meaningful consequences: our preferred model predicts average markdowns of 19.5%, while others predict average markdowns as large as 26.6%.</p>
       </details>
     </div>
 
@@ -114,19 +127,6 @@ author_profile: true
   <section id="working-papers" class="content-section">
     <h2 class="section-header">Working Papers</h2>
     
-    <div class="paper">
-      <h3>Bidding for Talent: A Test of Conduct in a High-Wage Labor Market</h3>
-      <p class="paper-meta">(with Benjamin Scuderi)</p>
-      <p class="paper-meta">[Updated, January 2026] Conditionally Accepted, <strong>American Economic Review</strong></p>
-      <div class="paper-links">
-        <a href="/files/Roussille_Scuderi_Jan2026.pdf" target="_blank">PDF</a>
-      </div>
-      <details class="paper-abstract">
-        <summary>Click to view abstract</summary>
-        <p>We develop a procedure for adjudicating between models of firm wage-setting conduct. Using data from a U.S. job search platform, we propose a methodology to aggregate workers' choices over menus of jobs into rankings of firms' non-wage amenities. We use these estimates to formulate a test of conduct based on exclusion restrictions. Oligopsonistic models incorporating strategic interactions between firms and tailoring of wage offers to workers' outside options are rejected in favor of monopsonistic models featuring near-uniform markdowns. Misspecification has meaningful consequences: our preferred model predicts average markdowns of 19.5%, while others predict average markdowns as large as 26.6%.</p>
-      </details>
-    </div>
-
     
         <div class="paper">
       <h3>The Illusion of Time: Gender Gaps in Job Search and Employment</h3>
@@ -146,7 +146,7 @@ author_profile: true
         <div class="paper">
       <h3>The Effects of a Shorter Workweek on Employment, Output, and Productivity</h3>
       <p class="paper-meta">(with Pauline Carry, Claire Montialoux, Elio Nimier-David and Alexandra Roulet)</p>
-       <p class="paper-meta">[October 2026] </p>
+       <p class="paper-meta">[October 2026] Revise and Resubmit, <strong> Quarterly Journal of Economics </p>
          <div class="paper-links">
         <a href="/files/CMNRR_2026.pdf" target="_blank">PDF</a>
       </div>
