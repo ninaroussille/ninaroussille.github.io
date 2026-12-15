@@ -13,7 +13,7 @@ author_profile: true
     <p>I joined MIT's Economics Department as an Assistant Professor in July 2023. I am also a Research Director at the International Growth Centre, for the Labour Markets, Skills, and Women's Economic Empowerment Initiative. I received my Phd in Economics from UC Berkeley.</p>
 
     <p>My research is in the field of labor economics, with a particular interest in the determinants of imperfect competition and the role of information frictions in income inequality.  <p>
-<p> I am hiring a predoc for two years, starting June 2017, apply here (deadline Jan 20, 2027):
+<p> I am hiring a predoc for two years, starting June 2027, apply here (deadline Jan 20, 2027):
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSchJ2Y5lI3rBGN2Bm7GdNw0ObcVcLWhgeDFULO9nhJFd9jAVw/viewform" target="_blank">Application Form</a> <p> 
      
 
